@@ -1,0 +1,6 @@
+server/downloads_youtube/
+__pycache__/
+venv/
+.env
+*.mp4
+*.mp3

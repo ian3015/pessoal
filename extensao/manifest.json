@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "YT Downloader Pro v2",
+  "version": "2.0",
+  "description": "Download de vídeos e áudios com notificações e metadados.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["http://localhost:5000/*"]
+}
